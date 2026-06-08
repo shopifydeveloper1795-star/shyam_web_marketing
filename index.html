@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopify Development & Digital Marketing</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fbff;
+    color:#222;
+}
+
+header{
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.logo span{
+    color:#2563eb;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.hero{
+    max-width:1200px;
+    margin:auto;
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+    padding:60px 20px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:60px;
+    line-height:1.2;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+.hero-content h1 span{
+    color:#2563eb;
+}
+
+.hero-content p{
+    font-size:18px;
+    color:#666;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#2563eb;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1746b3;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:550px;
+}
+
+.services{
+    background:#fff;
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:40px;
+    color:#0f172a;
+}
+
+.section-title p{
+    color:#666;
+}
+
+.service-grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:#f8fbff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+}
+
+.service-card h3{
+    margin:15px 0;
+    color:#2563eb;
+}
+
+.stats{
+    padding:80px 20px;
+    background:#2563eb;
+}
+
+.stats-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.stat{
+    color:white;
+}
+
+.stat h2{
+    font-size:45px;
+}
+
+.cta{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.cta h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    max-width:700px;
+    margin:auto;
+    color:#666;
+    margin-bottom:30px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:42px;
+}
+
+.nav-links{
+    display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="navbar">
+<div class="logo">Shopify<span>Market</span></div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Portfolio</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</div>
+</div>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>
+Grow Your Business With
+<span>Shopify Development</span>
+&
+<span>Digital Marketing</span>
+</h1>
+
+<p>
+We build professional Shopify stores and create powerful
+digital marketing strategies that help businesses generate
+more traffic, leads, conversions, and sales worldwide.
+</p>
+
+<a href="#" class="btn">Get Free Consultation</a>
+
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+alt="Digital Marketing">
+</div>
+
+</section>
+
+<section class="services">
+
+<div class="section-title">
+<h2>Our Services</h2>
+<p>Everything you need to grow online</p>
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>🛒 Shopify Store Development</h3>
+<p>Professional Shopify websites designed for conversions.</p>
+</div>
+
+<div class="service-card">
+<h3>📈 SEO Optimization</h3>
+<p>Improve Google rankings and increase organic traffic.</p>
+</div>
+
+<div class="service-card">
+<h3>📱 Social Media Marketing</h3>
+<p>Instagram, Facebook and LinkedIn marketing solutions.</p>
+</div>
+
+<div class="service-card">
+<h3>🎯 Lead Generation</h3>
+<p>Generate quality leads and increase sales effectively.</p>
+</div>
+
+<div class="service-card">
+<h3>💰 Google Ads</h3>
+<p>Reach targeted customers with high-converting campaigns.</p>
+</div>
+
+<div class="service-card">
+<h3>🚀 Brand Growth</h3>
+<p>Build authority and grow your business worldwide.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stats-container">
+
+<div class="stat">
+<h2>500+</h2>
+<p>Projects Completed</p>
+</div>
+
+<div class="stat">
+<h2>300+</h2>
+<p>Happy Clients</p>
+</div>
+
+<div class="stat">
+<h2>50+</h2>
+<p>Countries Reached</p>
+</div>
+
+<div class="stat">
+<h2>99%</h2>
+<p>Client Satisfaction</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Ready To Grow Your Business?</h2>
+
+<p>
+Launch your Shopify store and scale your brand with
+professional website development and digital marketing services.
+</p>
+
+<a href="#" class="btn">Contact Us Now</a>
+
+</section>
+
+<footer>
+© 2026 ShopifyMarket | Shopify Development & Digital Marketing
+</footer>
+
+</body>
+</html>
